@@ -1,0 +1,5 @@
+praw
+gTTS
+opencv-python
+moviepy
+openai-whisper
